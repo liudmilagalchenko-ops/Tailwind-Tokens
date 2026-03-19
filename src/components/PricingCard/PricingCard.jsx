@@ -22,7 +22,7 @@ function PricingCard({ title, priceAmount, pricePeriod, includesText, features, 
                     <p className="text-base text-text-muted my-4">{includesText}</p>
                     <ul className="list-none p-0">
                         {features.map((feature, i) => (
-                            <li key={i} className="flex items-center mb-2 text-base text-text-primary">
+                            <li key={i} className="flex items-center mb-2 text-sm text-text-primary">
                                 <span className="text-text-primary text-sm mr-2.5 font-normal">&#10003;</span>
                                 {feature}
                             </li>
