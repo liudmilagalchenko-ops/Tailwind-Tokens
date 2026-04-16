@@ -55,8 +55,8 @@
   /* ── Component — map to semantic tokens ──
    * These power specific UI elements.
    * e.g. --color-btn-primary → bg-btn-primary, hover:bg-btn-primary-hover */
-  --color-btn-primary:         var(--color-action-primary);
-  --color-btn-primary-hover:   var(--color-action-primary-hover);
+  --color-btn-primary:         #dc2626;
+  --color-btn-primary-hover:   #b91c1c;
   --color-btn-secondary:       var(--color-action-secondary);
   --color-btn-secondary-hover: var(--color-action-secondary-hover);
 
